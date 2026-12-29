@@ -1,0 +1,22 @@
+{
+  "name": "server-activity-alert",
+  "version": "1.0.0",
+  "description": "Windows desktop notifications and sound alerts for Minecraft server player activity",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "minecraft",
+    "server",
+    "activity",
+    "alert",
+    "notifier"
+  ],
+  "author": "PolandBall_YT",
+  "license": "ISC",
+  "dependencies": {
+    "minecraft-server-util": "^5.4.4",
+    "node-notifier": "^10.0.1"
+  }
+}
